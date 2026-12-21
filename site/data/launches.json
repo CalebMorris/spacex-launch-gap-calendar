@@ -1,6 +1,6 @@
 {
   "meta": {
-    "mostRecentLaunchDate": "2026-12-14T02:10:58Z"
+    "mostRecentLaunchDate": "2026-12-19T11:18:00Z"
   },
   "byDay": {
     "01-03": [
@@ -4895,6 +4895,12 @@
         "date": "2026-12-14T02:10:58Z",
         "status": "Success",
         "mission": "USSF-321"
+      },
+      {
+        "name": "Falcon 9 Block 5 | USSF-321",
+        "date": "2026-12-14T02:10:58Z",
+        "status": "Success",
+        "mission": "USSF-321"
       }
     ],
     "12-15": [
@@ -4967,6 +4973,12 @@
         "date": "2025-12-17T15:27:50Z",
         "status": "Success",
         "mission": "Starlink Group 15-13"
+      },
+      {
+        "name": "Falcon 9 Block 5 | USSF-491",
+        "date": "2026-12-17T06:19:16Z",
+        "status": "Success",
+        "mission": "USSF-491"
       }
     ],
     "12-18": [
@@ -4995,6 +5007,12 @@
         "date": "2023-12-19T04:01:00Z",
         "status": "Success",
         "mission": "Starlink Group 6-34"
+      },
+      {
+        "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+        "date": "2026-12-19T11:18:00Z",
+        "status": "Success",
+        "mission": "Amazon Leo (LF-04)"
       }
     ],
     "12-21": [
